@@ -3,7 +3,7 @@
 Python-based computational modelling of electrostatic potentials, electric fields and capacitance in parallel-plate capacitors using finite differences and iterative relaxation.
 
 <p align="center">
-  <img src="contour.png" width="550" alt="Electrostatic potential distribution">
+  <img src="contour(2).png" width="550" alt="Electrostatic potential distribution">
 </p>
 
 ## Overview
@@ -95,13 +95,13 @@ This expression provides a useful reference for assessing numerical results in t
 ### Electrostatic potential distribution
 
 <p align="center">
-  <img src="contour.png" width="600" alt="Calculated electrostatic potential at the capacitor midplane">
+  <img src="contour(2).png" width="600" alt="Calculated electrostatic potential at the capacitor midplane">
 </p>
 
 ### Dependence on plate separation
 
 <p align="center">
-  <img src="z.png" width="850" alt="Potential and capacitance as functions of plate separation">
+  <img src="z(1).png" width="850" alt="Potential and capacitance as functions of plate separation">
 </p>
 
 These figures illustrate the output of the original implementation and are provided as exploratory numerical examples.
